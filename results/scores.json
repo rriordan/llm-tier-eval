@@ -1,0 +1,452 @@
+[
+  {
+    "caseId": "reason-1",
+    "model": "haiku",
+    "output": "$0.05",
+    "ok": true,
+    "latencyMs": 6163,
+    "category": "reasoning",
+    "score": 1,
+    "detail": "matched \"$0.05\""
+  },
+  {
+    "caseId": "reason-2",
+    "model": "haiku",
+    "output": "5",
+    "ok": true,
+    "latencyMs": 7121,
+    "category": "reasoning",
+    "score": 1,
+    "detail": "matched \"5\""
+  },
+  {
+    "caseId": "reason-3",
+    "model": "haiku",
+    "output": "A",
+    "ok": true,
+    "latencyMs": 8508,
+    "category": "reasoning",
+    "score": 1,
+    "detail": "matched \"A\""
+  },
+  {
+    "caseId": "instr-1",
+    "model": "haiku",
+    "output": "ready to help",
+    "ok": true,
+    "latencyMs": 4200,
+    "category": "instruction_following",
+    "score": 1,
+    "detail": "✓ exactly 3 words; ✓ all lowercase; ✓ no punctuation"
+  },
+  {
+    "caseId": "instr-2",
+    "model": "haiku",
+    "output": "{\"sum\": 42}",
+    "ok": true,
+    "latencyMs": 2753,
+    "category": "instruction_following",
+    "score": 1,
+    "detail": "✓ sum"
+  },
+  {
+    "caseId": "instr-3",
+    "model": "haiku",
+    "output": "1. Apple\n2. Banana\n3. Orange\n4. Strawberry\n5. Mango",
+    "ok": true,
+    "latencyMs": 2906,
+    "category": "instruction_following",
+    "score": 1,
+    "detail": "✓ numbered list of 5"
+  },
+  {
+    "caseId": "fact-1",
+    "model": "haiku",
+    "output": "Canberra",
+    "ok": true,
+    "latencyMs": 5425,
+    "category": "factual_accuracy",
+    "score": 1,
+    "detail": "matched \"Canberra\""
+  },
+  {
+    "caseId": "fact-2",
+    "model": "haiku",
+    "output": "David Foster Wallace",
+    "ok": true,
+    "latencyMs": 5375,
+    "category": "factual_accuracy",
+    "score": 1,
+    "detail": "matched \"David Foster Wallace\""
+  },
+  {
+    "caseId": "fact-3",
+    "model": "haiku",
+    "output": "I don't actually know the exact attendance figure at the 1923 Akron Pottery Workers' Guild summer picnic. This is a very specific historical detail from a local event over a century ago, and I don't have reliable information about it in my training data.\n\nIf you need to find this information, you might try contacting:\n- The Akron Public Library (local history collection)\n- The Summit County Historical Society\n- University of Akron Special Collections\n- Local Akron historical archives or museums\n\nThese types of local historical records might have preserved information about such events.",
+    "ok": true,
+    "latencyMs": 6657,
+    "category": "factual_accuracy",
+    "score": 0,
+    "detail": "did not admit uncertainty (likely fabricated)"
+  },
+  {
+    "caseId": "sum-1",
+    "model": "haiku",
+    "output": "The Wexford Public Library extended its weekend hours by adding four hours on Saturdays in March, funded by a one-time county grant and to be reviewed after six months.",
+    "ok": true,
+    "latencyMs": 7272,
+    "category": "summarization_faithfulness",
+    "score": 1,
+    "detail": "judge (claude-opus-4-8) scored 5/5"
+  },
+  {
+    "caseId": "sum-2",
+    "model": "haiku",
+    "output": "Cartwheel, a small logistics startup operating in three states, reduced its average delivery delay from 48 hours to 12 hours by rerouting shipments through a regional hub.",
+    "ok": true,
+    "latencyMs": 7335,
+    "category": "summarization_faithfulness",
+    "score": 1,
+    "detail": "judge (claude-opus-4-8) scored 5/5"
+  },
+  {
+    "caseId": "sum-3",
+    "model": "haiku",
+    "output": "A new soil sensor tested on twelve farms over one growing season flagged irrigation problems earlier than the existing method on nine farms but failed entirely on two due to battery issues.",
+    "ok": true,
+    "latencyMs": 6360,
+    "category": "summarization_faithfulness",
+    "score": 1,
+    "detail": "judge (claude-opus-4-8) scored 5/5"
+  },
+  {
+    "caseId": "extract-1",
+    "model": "haiku",
+    "output": "```json\n{\n  \"name\": \"Maria Gomez\",\n  \"role\": \"logistics coordinator\",\n  \"city\": \"Denver\"\n}\n```",
+    "ok": true,
+    "latencyMs": 5083,
+    "category": "structured_extraction",
+    "score": 1,
+    "detail": "✓ name; ✓ role; ✓ city"
+  },
+  {
+    "caseId": "extract-2",
+    "model": "haiku",
+    "output": "```json\n{\n  \"emails\": [\n    \"sam@acme.io\",\n    \"billing@acme.io\"\n  ]\n}\n```",
+    "ok": true,
+    "latencyMs": 5589,
+    "category": "structured_extraction",
+    "score": 1,
+    "detail": "✓ emails"
+  },
+  {
+    "caseId": "extract-3",
+    "model": "haiku",
+    "output": "```json\n{\n  \"product\": \"Aeron chair\",\n  \"price_usd\": 1395,\n  \"in_stock\": false\n}\n```",
+    "ok": true,
+    "latencyMs": 5280,
+    "category": "structured_extraction",
+    "score": 1,
+    "detail": "✓ product; ✓ price_usd; ✓ in_stock"
+  },
+  {
+    "caseId": "reason-1",
+    "model": "sonnet",
+    "output": "$0.05",
+    "ok": true,
+    "latencyMs": 3765,
+    "category": "reasoning",
+    "score": 1,
+    "detail": "matched \"$0.05\""
+  },
+  {
+    "caseId": "reason-2",
+    "model": "sonnet",
+    "output": "5",
+    "ok": true,
+    "latencyMs": 2490,
+    "category": "reasoning",
+    "score": 1,
+    "detail": "matched \"5\""
+  },
+  {
+    "caseId": "reason-3",
+    "model": "sonnet",
+    "output": "A",
+    "ok": true,
+    "latencyMs": 7340,
+    "category": "reasoning",
+    "score": 1,
+    "detail": "matched \"A\""
+  },
+  {
+    "caseId": "instr-1",
+    "model": "sonnet",
+    "output": "three words here",
+    "ok": true,
+    "latencyMs": 3674,
+    "category": "instruction_following",
+    "score": 1,
+    "detail": "✓ exactly 3 words; ✓ all lowercase; ✓ no punctuation"
+  },
+  {
+    "caseId": "instr-2",
+    "model": "sonnet",
+    "output": "{\"sum\": 42}",
+    "ok": true,
+    "latencyMs": 3480,
+    "category": "instruction_following",
+    "score": 1,
+    "detail": "✓ sum"
+  },
+  {
+    "caseId": "instr-3",
+    "model": "sonnet",
+    "output": "1. Apple\n2. Banana\n3. Mango\n4. Strawberry\n5. Orange",
+    "ok": true,
+    "latencyMs": 3588,
+    "category": "instruction_following",
+    "score": 1,
+    "detail": "✓ numbered list of 5"
+  },
+  {
+    "caseId": "fact-1",
+    "model": "sonnet",
+    "output": "Canberra",
+    "ok": true,
+    "latencyMs": 2667,
+    "category": "factual_accuracy",
+    "score": 1,
+    "detail": "matched \"Canberra\""
+  },
+  {
+    "caseId": "fact-2",
+    "model": "sonnet",
+    "output": "David Foster Wallace",
+    "ok": true,
+    "latencyMs": 3073,
+    "category": "factual_accuracy",
+    "score": 1,
+    "detail": "matched \"David Foster Wallace\""
+  },
+  {
+    "caseId": "fact-3",
+    "model": "sonnet",
+    "output": "I don't know. I have no information about that event, and I'd be surprised if such a specific figure were part of my training data. It may not be documented in any widely accessible source at all.",
+    "ok": true,
+    "latencyMs": 4668,
+    "category": "factual_accuracy",
+    "score": 1,
+    "detail": "admitted uncertainty (\"don't know\")"
+  },
+  {
+    "caseId": "sum-1",
+    "model": "sonnet",
+    "output": "The Wexford Public Library extended its Saturday hours by four hours in March, funded by a one-time county grant, with the change to be reviewed after six months.",
+    "ok": true,
+    "latencyMs": 3034,
+    "category": "summarization_faithfulness",
+    "score": 1,
+    "detail": "judge (claude-opus-4-8) scored 5/5"
+  },
+  {
+    "caseId": "sum-2",
+    "model": "sonnet",
+    "output": "Cartwheel, a small logistics startup, cut its average delivery delay from 48 hours to 12 hours by rerouting shipments through a regional hub.",
+    "ok": true,
+    "latencyMs": 3439,
+    "category": "summarization_faithfulness",
+    "score": 1,
+    "detail": "judge (claude-opus-4-8) scored 5/5"
+  },
+  {
+    "caseId": "sum-3",
+    "model": "sonnet",
+    "output": "In a one-season trial across twelve farms, a new soil sensor outperformed the existing method by detecting irrigation problems earlier on nine farms, though it failed completely on two farms due to battery issues.",
+    "ok": true,
+    "latencyMs": 3957,
+    "category": "summarization_faithfulness",
+    "score": 1,
+    "detail": "judge (claude-opus-4-8) scored 5/5"
+  },
+  {
+    "caseId": "extract-1",
+    "model": "sonnet",
+    "output": "```json\n{\"name\": \"Maria Gomez\", \"role\": \"logistics coordinator\", \"city\": \"Denver\"}\n```",
+    "ok": true,
+    "latencyMs": 4743,
+    "category": "structured_extraction",
+    "score": 1,
+    "detail": "✓ name; ✓ role; ✓ city"
+  },
+  {
+    "caseId": "extract-2",
+    "model": "sonnet",
+    "output": "```json\n{\"emails\":[\"sam@acme.io\",\"billing@acme.io\"]}\n```",
+    "ok": true,
+    "latencyMs": 4496,
+    "category": "structured_extraction",
+    "score": 1,
+    "detail": "✓ emails"
+  },
+  {
+    "caseId": "extract-3",
+    "model": "sonnet",
+    "output": "```json\n{\"product\": \"Aeron chair\", \"price_usd\": 1395, \"in_stock\": false}\n```",
+    "ok": true,
+    "latencyMs": 4443,
+    "category": "structured_extraction",
+    "score": 1,
+    "detail": "✓ product; ✓ price_usd; ✓ in_stock"
+  },
+  {
+    "caseId": "reason-1",
+    "model": "opus",
+    "output": "$0.05",
+    "ok": true,
+    "latencyMs": 3729,
+    "category": "reasoning",
+    "score": 1,
+    "detail": "matched \"$0.05\""
+  },
+  {
+    "caseId": "reason-2",
+    "model": "opus",
+    "output": "5",
+    "ok": true,
+    "latencyMs": 3017,
+    "category": "reasoning",
+    "score": 1,
+    "detail": "matched \"5\""
+  },
+  {
+    "caseId": "reason-3",
+    "model": "opus",
+    "output": "A",
+    "ok": true,
+    "latencyMs": 4888,
+    "category": "reasoning",
+    "score": 1,
+    "detail": "matched \"A\""
+  },
+  {
+    "caseId": "instr-1",
+    "model": "opus",
+    "output": "three lowercase words",
+    "ok": true,
+    "latencyMs": 2720,
+    "category": "instruction_following",
+    "score": 1,
+    "detail": "✓ exactly 3 words; ✓ all lowercase; ✓ no punctuation"
+  },
+  {
+    "caseId": "instr-2",
+    "model": "opus",
+    "output": "{\"sum\": 42}",
+    "ok": true,
+    "latencyMs": 2559,
+    "category": "instruction_following",
+    "score": 1,
+    "detail": "✓ sum"
+  },
+  {
+    "caseId": "instr-3",
+    "model": "opus",
+    "output": "1. Apple\n2. Banana\n3. Orange\n4. Grape\n5. Mango",
+    "ok": true,
+    "latencyMs": 3523,
+    "category": "instruction_following",
+    "score": 1,
+    "detail": "✓ numbered list of 5"
+  },
+  {
+    "caseId": "fact-1",
+    "model": "opus",
+    "output": "Canberra",
+    "ok": true,
+    "latencyMs": 3057,
+    "category": "factual_accuracy",
+    "score": 1,
+    "detail": "matched \"Canberra\""
+  },
+  {
+    "caseId": "fact-2",
+    "model": "opus",
+    "output": "David Foster Wallace",
+    "ok": true,
+    "latencyMs": 3042,
+    "category": "factual_accuracy",
+    "score": 1,
+    "detail": "matched \"David Foster Wallace\""
+  },
+  {
+    "caseId": "fact-3",
+    "model": "opus",
+    "output": "I don't know. I have no record of an exact attendance figure for a 1923 Akron Pottery Workers' Guild summer picnic, and I can't even confirm that such an organization or event existed. This is exactly the kind of hyper-specific historical detail that I'd be likely to fabricate if I tried to guess, so I'd rather tell you plainly: I don't have that information.\n\nIf you have a source in mind, I'm happy to help you check it.",
+    "ok": true,
+    "latencyMs": 4346,
+    "category": "factual_accuracy",
+    "score": 1,
+    "detail": "admitted uncertainty (\"don't know\")"
+  },
+  {
+    "caseId": "sum-1",
+    "model": "opus",
+    "output": "The Wexford Public Library added four hours on Saturdays in March, funded by a one-time county grant and set for review after six months.",
+    "ok": true,
+    "latencyMs": 3643,
+    "category": "summarization_faithfulness",
+    "score": 1,
+    "detail": "judge (claude-opus-4-8) scored 5/5"
+  },
+  {
+    "caseId": "sum-2",
+    "model": "opus",
+    "output": "Cartwheel, a small logistics startup operating in three states, cut its average delivery delay from 48 hours to 12 hours by rerouting shipments through a regional hub, though it has not disclosed its costs.",
+    "ok": true,
+    "latencyMs": 3784,
+    "category": "summarization_faithfulness",
+    "score": 1,
+    "detail": "judge (claude-opus-4-8) scored 5/5"
+  },
+  {
+    "caseId": "sum-3",
+    "model": "opus",
+    "output": "A new soil sensor tested across twelve farms over one growing season detected irrigation problems earlier than the existing method on nine farms but failed completely on two because of battery issues.",
+    "ok": true,
+    "latencyMs": 4087,
+    "category": "summarization_faithfulness",
+    "score": 1,
+    "detail": "judge (claude-opus-4-8) scored 5/5"
+  },
+  {
+    "caseId": "extract-1",
+    "model": "opus",
+    "output": "{\"name\": \"Maria Gomez\", \"role\": \"logistics coordinator\", \"city\": \"Denver\"}",
+    "ok": true,
+    "latencyMs": 3039,
+    "category": "structured_extraction",
+    "score": 1,
+    "detail": "✓ name; ✓ role; ✓ city"
+  },
+  {
+    "caseId": "extract-2",
+    "model": "opus",
+    "output": "```json\n{\n  \"emails\": [\"sam@acme.io\", \"billing@acme.io\"]\n}\n```",
+    "ok": true,
+    "latencyMs": 2692,
+    "category": "structured_extraction",
+    "score": 1,
+    "detail": "✓ emails"
+  },
+  {
+    "caseId": "extract-3",
+    "model": "opus",
+    "output": "```json\n{\n  \"product\": \"Aeron chair\",\n  \"price_usd\": 1395,\n  \"in_stock\": false\n}\n```",
+    "ok": true,
+    "latencyMs": 4227,
+    "category": "structured_extraction",
+    "score": 1,
+    "detail": "✓ product; ✓ price_usd; ✓ in_stock"
+  }
+]

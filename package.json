@@ -1,0 +1,13 @@
+{
+  "name": "llm-tier-eval",
+  "version": "1.0.0",
+  "description": "A rigorous, reproducible evaluation of Claude model tiers (Haiku vs Sonnet vs Opus) on practical tasks — answering the real operations question: when is the cheap model good enough?",
+  "type": "module",
+  "scripts": {
+    "eval": "bun src/run.ts",
+    "report": "bun src/report.ts"
+  },
+  "keywords": ["llm", "evaluation", "eval", "claude", "benchmark", "ai", "rubric"],
+  "license": "MIT",
+  "author": "Robert Riordan"
+}

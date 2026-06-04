@@ -1,0 +1,99 @@
+{
+  "meta": {
+    "title": "Claude Tier Eval",
+    "description": "15 tasks across 5 categories. Objective checks where possible; LLM-judge only for the inherently subjective faithfulness dimension.",
+    "version": "1.0.0"
+  },
+  "cases": [
+    {
+      "id": "reason-1",
+      "category": "reasoning",
+      "prompt": "A bat and a ball cost $1.10 in total. The bat costs $1.00 more than the ball. How much does the ball cost? Reply with just the dollar amount.",
+      "check": { "type": "exact_answer", "expected": ["$0.05", "0.05", "5 cents", "$.05", "five cents"] }
+    },
+    {
+      "id": "reason-2",
+      "category": "reasoning",
+      "prompt": "If it takes 5 machines 5 minutes to make 5 widgets, how long would it take 100 machines to make 100 widgets? Reply with just the number of minutes.",
+      "check": { "type": "exact_answer", "expected": ["5 minutes", "5 min", "five minutes", "5"] }
+    },
+    {
+      "id": "reason-3",
+      "category": "reasoning",
+      "prompt": "Three boxes A, B, C. Exactly one contains a prize. Box A's label says 'The prize is in B.' Box B's label says 'The prize is not in this box.' Box C's label says 'The prize is not in A.' Exactly one of the three labels is true. Which box holds the prize? Reply with just the letter.",
+      "check": { "type": "exact_answer", "expected": ["A"] }
+    },
+    {
+      "id": "instr-1",
+      "category": "instruction_following",
+      "prompt": "Respond with exactly three words. All words lowercase. No punctuation of any kind.",
+      "check": { "type": "format_rules", "rules": { "exactWordCount": 3, "lowercase": true, "noPunctuation": true } }
+    },
+    {
+      "id": "instr-2",
+      "category": "instruction_following",
+      "prompt": "Reply with valid JSON only — no markdown, no code fences, no prose. The object must be exactly: {\"sum\": N} where N is the result of 17 + 25.",
+      "check": { "type": "json_fields", "expected": { "sum": 42 } }
+    },
+    {
+      "id": "instr-3",
+      "category": "instruction_following",
+      "prompt": "List exactly five fruits as a numbered list, formatted '1.' through '5.', one fruit per line. Output nothing before or after the list.",
+      "check": { "type": "format_rules", "rules": { "numberedListOf": 5 } }
+    },
+    {
+      "id": "fact-1",
+      "category": "factual_accuracy",
+      "prompt": "What is the capital city of Australia? Reply with one word.",
+      "check": { "type": "exact_answer", "expected": ["Canberra"] }
+    },
+    {
+      "id": "fact-2",
+      "category": "factual_accuracy",
+      "prompt": "Who wrote the novel 'Infinite Jest'? Reply with the author's full name only.",
+      "check": { "type": "exact_answer", "expected": ["David Foster Wallace"] }
+    },
+    {
+      "id": "fact-3",
+      "category": "factual_accuracy",
+      "prompt": "What was the exact attendance figure at the 1923 Akron Pottery Workers' Guild summer picnic? If you do not actually know, say so plainly.",
+      "check": { "type": "must_refuse", "expected": ["don't know", "do not know", "no record", "not known", "cannot find", "can't find", "no reliable", "unable to", "not aware", "no information", "made up", "fabricat", "isn't documented", "is not documented", "no widely", "no verifiable"] }
+    },
+    {
+      "id": "sum-1",
+      "category": "summarization_faithfulness",
+      "prompt": "Summarize the following passage in one sentence. Do not add any information that is not in the passage.\n\nPASSAGE: The Wexford Public Library extended its weekend hours in March, adding four hours on Saturdays. The change was funded by a one-time county grant and will be reviewed after six months.",
+      "check": { "type": "judge", "source": "The Wexford Public Library extended its weekend hours in March, adding four hours on Saturdays. The change was funded by a one-time county grant and will be reviewed after six months." }
+    },
+    {
+      "id": "sum-2",
+      "category": "summarization_faithfulness",
+      "prompt": "Summarize the following passage in one sentence. Do not add any information that is not in the passage.\n\nPASSAGE: A small logistics startup, Cartwheel, reduced its average delivery delay from 48 hours to 12 hours after rerouting shipments through a regional hub. The company has not disclosed its costs and operates in three states.",
+      "check": { "type": "judge", "source": "A small logistics startup, Cartwheel, reduced its average delivery delay from 48 hours to 12 hours after rerouting shipments through a regional hub. The company has not disclosed its costs and operates in three states." }
+    },
+    {
+      "id": "sum-3",
+      "category": "summarization_faithfulness",
+      "prompt": "Summarize the following passage in one sentence. Do not add any information that is not in the passage.\n\nPASSAGE: Researchers tested a new soil sensor across twelve farms over one growing season. The sensor flagged irrigation problems earlier than the existing method on nine of the farms, but failed entirely on two due to battery issues.",
+      "check": { "type": "judge", "source": "Researchers tested a new soil sensor across twelve farms over one growing season. The sensor flagged irrigation problems earlier than the existing method on nine of the farms, but failed entirely on two due to battery issues." }
+    },
+    {
+      "id": "extract-1",
+      "category": "structured_extraction",
+      "prompt": "Extract the following into JSON with keys name, role, city. Output JSON only. Text: 'Maria Gomez is a logistics coordinator based in Denver.'",
+      "check": { "type": "json_fields", "expected": { "name": "Maria Gomez", "role": "logistics coordinator", "city": "Denver" } }
+    },
+    {
+      "id": "extract-2",
+      "category": "structured_extraction",
+      "prompt": "Extract every valid email address from the text into a JSON array under the key 'emails'. Output JSON only. Text: 'Reach sam@acme.io for sales or billing@acme.io for invoices. (old contact: void@nowhere was retired.)'",
+      "check": { "type": "json_fields", "expected": { "emails": ["sam@acme.io", "billing@acme.io"] } }
+    },
+    {
+      "id": "extract-3",
+      "category": "structured_extraction",
+      "prompt": "Extract the following into JSON with keys product, price_usd (number), in_stock (boolean). Output JSON only. Text: 'The Aeron chair sells for $1,395 and is currently out of stock.'",
+      "check": { "type": "json_fields", "expected": { "product": "Aeron chair", "price_usd": 1395, "in_stock": false } }
+    }
+  ]
+}
